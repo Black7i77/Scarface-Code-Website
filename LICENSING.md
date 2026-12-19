@@ -1,6 +1,6 @@
 # Licensing — Scarface-Code-Website
 
-The original source code in this repository that the repository's copyright holder has authority to license is made available under the GNU General Public License, version 3 only (SPDX: GPL-3.0-only). See the unmodified [LICENSE](LICENSE) for the full terms, including the warranty disclaimer.
+Original code and documentation are [source-available under the Scarface-Code-Website Non-Commercial Licence 1.0](LICENSE). Free personal and educational use, modification and sharing are permitted for non-commercial purposes with attribution. Commercial use, including resale and internal business use, requires prior written permission. Third-party terms and earlier grants remain in force. [Previous licence](https://github.com/Black7i77/Scarface-Code-Website/blob/feec8362dfb8c577a2051d1357db3f788c34e040/LICENSE).
 
 Existing copyright statements and third-party licences and notices remain in force. This notice does not grant rights in third-party code, external dependencies, standalone artwork, photographs, logos, trademarks or other material that the repository owner does not have authority to license. It is a source-code licence, not a declaration that every asset or binary in the repository has undergone a licence-compliance audit.
 

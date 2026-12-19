@@ -24,3 +24,7 @@ The device display on the site is an **illustrative HTML mock-up**, not an actua
 ## Notes
 
 This is an independent project, not affiliated with Microsoft or Visual Studio Code. Website is static, no analytics, trackers, external fonts or runtime dependencies.
+
+## Licence
+
+Original code and documentation are [source-available under the Scarface-Code-Website Non-Commercial Licence 1.0](LICENSE). Free personal and educational use, modification and sharing are permitted for non-commercial purposes with attribution. Commercial use, including resale and internal business use, requires prior written permission. Third-party terms and earlier grants remain in force. [Previous licence](https://github.com/Black7i77/Scarface-Code-Website/blob/feec8362dfb8c577a2051d1357db3f788c34e040/LICENSE). See [licensing details](LICENSING.md).
